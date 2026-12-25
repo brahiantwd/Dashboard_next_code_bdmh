@@ -1,0 +1,19 @@
+/* Personalización visual para Next Code Barbería */
+:root { --nc-ink: #22212a; --nc-gold: #c7a66a; --nc-bg: #f6f5f2; }
+body { background-color: var(--nc-bg); }
+#accordionSidebar { background: linear-gradient(180deg, #25232b 0%, #17161b 100%) !important; }
+#accordionSidebar .sidebar-brand { min-height: 4.5rem; }
+#accordionSidebar .sidebar-brand-text { letter-spacing: .08em; font-size: .82rem; }
+#accordionSidebar .nav-item .nav-link { padding-top: .9rem; padding-bottom: .9rem; }
+#accordionSidebar .nav-item .nav-link i { color: var(--nc-gold); }
+#accordionSidebar .nav-item.active .nav-link { color: #fff; font-weight: 700; }
+#accordionSidebar .nav-item.active .nav-link i { color: var(--nc-gold); }
+.text-primary { color: #9a773b !important; }
+.btn-primary, .bg-primary { background-color: #9a773b !important; border-color: #9a773b !important; }
+.border-left-primary { border-left: .25rem solid #c7a66a !important; }
+.border-left-success { border-left: .25rem solid #3c9b78 !important; }
+.card { border-radius: .55rem; }
+.card-header { background-color: #fff; }
+.topbar { box-shadow: 0 .15rem 1rem rgba(30,25,15,.05); }
+.badge-success { background-color: #31866a; }
+@media (max-width: 767.98px) { .table-responsive { font-size: .82rem; } }
